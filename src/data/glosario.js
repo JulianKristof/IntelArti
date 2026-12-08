@@ -1,0 +1,22 @@
+export const GLOSARIO = [
+  { id: "algoritmo", termino: "Algoritmo", definicion: "Conjunto ordenado de instrucciones o pasos que permiten resolver un problema o realizar una tarea." },
+  { id: "aprendizaje-automatico", termino: "Aprendizaje automático (Machine Learning)", definicion: "Área de la IA que desarrolla métodos para que los sistemas encuentren patrones en datos y realicen predicciones." },
+  { id: "aprendizaje-profundo", termino: "Aprendizaje profundo (Deep Learning)", definicion: "Tipo de aprendizaje automático que utiliza redes neuronales con varias capas para procesar información compleja." },
+  { id: "sesgo", termino: "Sesgo", definicion: "Tendencia sistemática que puede producir resultados injustos o poco representativos." },
+  { id: "chatbot", termino: "Chatbot", definicion: "Programa diseñado para conversar con personas mediante texto o voz." },
+  { id: "datos", termino: "Datos", definicion: "Información que un sistema puede procesar, como textos, imágenes, sonidos o números." },
+  { id: "dataset", termino: "Dataset o conjunto de datos", definicion: "Colección organizada de ejemplos utilizada para analizar información o entrenar y evaluar modelos." },
+  { id: "etiquetado", termino: "Etiquetado", definicion: "Proceso de asignar categorías o respuestas a ejemplos para indicar qué representan." },
+  { id: "inteligencia-artificial", termino: "Inteligencia artificial", definicion: "Campo de la informática que desarrolla sistemas capaces de realizar tareas como reconocer patrones, generar contenido o hacer predicciones." },
+  { id: "modelo", termino: "Modelo", definicion: "Estructura matemática entrenada para procesar entradas y producir predicciones, clasificaciones o contenido." },
+  { id: "modelo-generativo", termino: "Modelo generativo", definicion: "Modelo capaz de producir contenido nuevo, como texto, imágenes, audio o código." },
+  { id: "parametro", termino: "Parámetro", definicion: "Valor interno de un modelo que se ajusta durante el entrenamiento para modificar su comportamiento." },
+  { id: "prompt", termino: "Prompt o instrucción", definicion: "Texto, pregunta o indicación que una persona proporciona a una herramienta de IA para orientar su respuesta." },
+  { id: "red-neuronal", termino: "Red neuronal", definicion: "Modelo inspirado de forma general en conexiones neuronales, formado por unidades que procesan información en capas." },
+  { id: "entrenamiento", termino: "Entrenamiento", definicion: "Proceso en el que un modelo ajusta sus parámetros utilizando ejemplos." },
+  { id: "validacion", termino: "Validación", definicion: "Evaluación del comportamiento de un modelo con datos separados de los utilizados para entrenarlo." },
+  { id: "alucinacion", termino: "Alucinación", definicion: "Respuesta generada por un modelo que parece convincente, pero contiene información falsa o inventada." },
+  { id: "automatizacion", termino: "Automatización", definicion: "Uso de tecnología para ejecutar tareas con menor intervención manual." },
+  { id: "clasificacion", termino: "Clasificación", definicion: "Tarea que asigna una entrada a una categoría definida." },
+  { id: "prediccion", termino: "Predicción", definicion: "Estimación de un resultado o valor posible a partir de datos y patrones." }
+];
